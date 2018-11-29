@@ -14,7 +14,7 @@ only exist for linear and quadratic polynomials. Although FE schemes based on
 multi-linear maps and indistinguishability obfuscation that support more general
 functions already exist in theory, currently they are far from being practical.
 
-GoFE offers different implementations of these two classes of FE schemes:
+GoFE and CiFEr offer different implementations of these two classes of FE schemes:
 * **Inner product** schemes  where _f: **x** &rarr; = <**x**, **y**> = 
 x<sub>1</sub>y<sub>1</sub> + ... + x<sub>n</sub>y<sub>n</sub>_. 
 Here **x** and **y** are vectors, e.g. **x** = (x<sub>1</sub>, ..., x<sub>n</sub>)
@@ -49,7 +49,7 @@ a single decryptor that computes *f(x)*.
  many interesting real life problems such as data mining over encrypted data.
 
 Every multi input scheme operates on a series of instances of a particular
-underlying single input scheme. All GoFE implementations of multi input schemes
+underlying single input scheme. All GoFE and CiFEr implementations of multi input schemes
 are based on the work of _Abdalla et. al._ ([paper](https://eprint.iacr.org/2017/972.pdf)).
 
 ## Security levels of FE schemes

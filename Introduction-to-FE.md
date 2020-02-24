@@ -49,12 +49,11 @@ a single decryptor that computes *f(x)*.
  many interesting real life problems such as data mining over encrypted data.
 
 Every multi input scheme operates on a series of instances of a particular
-underlying single input scheme. All GoFE and CiFEr implementations of multi input schemes
-are based on the work of _Abdalla et. al._ ([paper](https://eprint.iacr.org/2017/972.pdf)).
+underlying single input scheme.
 
 ## Security levels of FE schemes
 With respect to assumptions in security proofs of FE schemes, we differentiate between schemes with:
 * **selective security under chosen-plaintext attacks** (s-IND-CPA security) schemes, which are secure against selective adversaries. This means the adversary in
  the security game commits to the challenge (messages _m0_ and _m1_) before seeing public 
 parameters of the scheme.
-* **adaptive security under chosen-plaintext attacks** (IND-CPA security) schemes, which make no such assumption and achieve full security.
+* **adaptive security under chosen-plaintext attacks** (IND-CPA security) and **simulation based security**  schemes, which make no such assumption and achieve full security.
